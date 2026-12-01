@@ -1,4 +1,4 @@
 a= "this is a cow"
 print(a.upper())
 print(a.lower())
-print(a.title())
+print(a.swapcase())
